@@ -82,4 +82,6 @@ Un simulateur de télémétrie est un programme qui génère des mesures artific
 Dernière étape réalisée : création et configuration de l’environnement Python, installation des bibliothèques et génération de requirements.txt.
 
 Prochaine étape : commencer le développement du backend Python en s’appuyant sur l’environnement virtuel et les dépendances déjà installées.
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/kat4k66/ai-space?utm_source=readme&utm_medium=badge)
+
 
